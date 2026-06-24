@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="script.js"></script>
+    <title>Student Dashboard</title>
+</head>
+<body>
+    <div class="container">
+
+        <aside class="sidebar">
+            <h2>Dashboard</h2>
+
+            <ul>
+                <li>Home</li>
+                <li>Tasks</li>
+                <li>Notes</li>
+                <li>Timer</li>
+                <li>Settings</li>
+            </ul>
+        </aside>
+
+        <main class="dashboard">
+            <header></header>
+
+            <section class="top-widgets">
+                <div class="card weather-card">
+                    <section class="weather-section">
+
+                        <h2>Weather</h2>
+
+                        <div class="weather-input-area">
+
+                            <input
+                            type="text"
+                            id="cityInput"
+                            placeholder="Enter city"
+                            >
+
+                            <button id="searchWeatherBtn">
+                            Search
+                            </button>
+
+                        </div>
+
+                        <div id="weatherResult">
+
+                            <p>Search a city</p>
+
+                        </div>
+
+                        </section>
+                </div>
+
+                <div class="card quote-card"></div>
+
+                <div class="card timer-card">
+                    <section class="pomodora-section">
+                        <h2>Pomodora Timer</h2>
+
+                        <div id="timerDisplay">25:00</div>
+
+                        <div class="timer-buttons">
+                            <button id="startBtn">Start</button>
+                            <button id="pauseBtn">Pause</button>
+                            <button id="resetBtn">Reset</button>
+
+                        </div>
+                    </section>
+                </div>
+            </section>
+
+            <section class="tasks-section">
+                <h2>Tasks</h2>
+
+                <input type="text" id="taskInput">
+
+                <button id="addTaskBtn">Add Task</button>
+
+                <ul id="taskList"></ul>
+            </section>
+
+            <section class="notes-section">
+                <h2>Notes</h2>
+                <div class="notes-input-area">
+
+                    <textarea id="noteInput" placeholder="Write your Note...."></textarea>
+                    <button id="addNoteBtn">Add Note</button>
+                </div>
+                <div id="notesContainer"></div>
+            </section>
+        </main>
+    </div>
+</body>
+</html>
